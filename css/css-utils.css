@@ -1,0 +1,48 @@
+.d-flex{
+    display: flex;
+}
+.wrap{
+    flex-wrap: wrap;
+}
+.item-center{
+    align-items: center;
+}
+.centent-center{
+    justify-content: center;
+}
+.margin-20{
+    margin-top: 20px;
+}
+.margin-25{
+    margin-top: 25px;
+}
+.margin-23{
+    margin-top: 23px;
+}
+.margin-60{
+    margin-left: 60px;
+}
+.f-sarif{
+    font-family: sans-serif;
+}
+.border-5{
+    border-radius: 5px;
+}
+.color-white{
+    color: white;
+}
+.color-black{
+    color: black;
+}
+.bg-black{
+    background-color: black;
+}
+.w-850{
+    width: 850px;
+}
+.weight-600{
+    font-weight: 600;
+}
+.decoration-none{
+    text-decoration: none;
+}

@@ -1,0 +1,153 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #111;
+  background: #fff;
+  overflow-x: hidden;
+}
+
+/* Header */
+.faq-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  padding: 10px 5%;
+}
+
+#netflix-logo { height: 30px; }
+
+.actions .btn {
+  height: 32px;
+  border-radius: 6px;
+  padding: 5px 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: #000;
+  border: 1px solid #aaa;
+  color: #fff;
+  margin-right: 10px;
+}
+.btn-red {
+  background: red;
+  border: none;
+  color: #fff;
+}
+
+/* Back Navigation */
+.back-nav {
+  padding: 15px 5%;
+}
+.back-link {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Main Content */
+main {
+  padding: 20px 5%;
+  max-width: 1200px;
+  margin: auto;
+}
+.faq-section {
+  margin-bottom: 25px;
+}
+.faq-section h1, .faq-section h2 {
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+.faq-img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+}
+.faq-section p, .faq-section ol {
+  margin: 10px 0;
+}
+
+/* Feedback */
+.feedback-links a {
+  margin-left: 15px;
+  color: #000;
+  text-decoration: underline;
+}
+
+.feedback{
+  margin-top: 20px;
+}
+
+/* Footer */
+.faq-footer {
+  background: #000;
+  color: #fff;
+  padding: 30px 5%;
+}
+.faq-footer hr{
+  margin-top: 15px;
+}
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+}
+#contact {
+  background: #fff;
+  color: #000;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  margin-left: 45px;
+}
+.lang {
+  margin: 20px 0;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: #000;
+  color: white;
+  width: 100px;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+.faq-section ol{
+  margin-left: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .actions {
+    margin-top: 10px;
+  }
+  .faq-section h1, .faq-section h2 {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 480px) {
+  .faq-header, .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-top #contact{
+    margin-left: 0px;
+    margin-top: 10px;
+  }
+  .btn { width: 100px; font-size: 16px; }
+  .back-link { font-size: 12px; }
+  .faq-section h1, .faq-section h2 { font-size: 1.2rem; }
+}

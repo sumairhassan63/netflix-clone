@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(31, 30, 30);
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.left img {
+    width: 100px;
+    height: auto;
+}
+
+.left button {
+    background-color: black;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.right select,
+.right button {
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid white;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+#newsroom {
+    border: 1px solid white;
+}
+#resources {
+    width: 140px;
+}
+#apply {
+    border-radius: 4px;
+}
+#login {
+    border-radius: 4px;
+    background-color: rgb(240, 19, 19);
+    border: none;
+}
+
+/* DISCOVER */
+.discover {
+    background-color: black;
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("/css/images/media-center/onlyon netflix.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px 70px;
+}
+
+#stories {
+    font-size: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#srch {
+    background-color: rgb(24, 23, 23);
+    width: 80%;
+    max-width: 400px;
+    height: 40px;
+    margin-top: 30px;
+    font-size: 18px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding-left: 10px;
+    color: white;
+    opacity: 0.9;
+}
+
+/* INTEREST */
+.interest {
+    background-color: rgb(31, 30, 30);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 10px;
+    padding: 20px;
+}
+
+.my-choice {
+    font-size: 20px;
+}
+
+.month {
+    color: white;
+    background-color: rgb(31, 30, 30);
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* FILTER BUTTONS */
+.filters {
+    background-color: rgb(31, 30, 30);
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    margin: 5px;
+    background-color: rgb(83, 80, 80);
+    color: white;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.cards img {
+    width: 200px;
+    height: auto;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.cards img:hover {
+    transform: scale(1.05);
+    border: 1px solid white;
+}
+
+/* LOOKING SECTION */
+.looking {
+    text-align: end;
+    color: white;
+    background-image: url("/css/images/media-center/looking.jpeg");
+    height: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 20px;
+    padding: 80px 20px;
+}
+
+.looking h2 {
+    margin-bottom: 20px;
+}
+
+.looking p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.looking button {
+    width: 160px;
+    height: 45px;
+    background-color: black;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* FOOTER */
+.foot {
+    display: flex;
+    justify-content: left;
+    background-color: black;
+    padding: 30px 10px;
+    flex-wrap: wrap;
+    padding-left: 5%;
+}
+.foot div{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+    margin-right: 20%;
+}
+.bold{
+    font-size: 4px;
+    font-weight: 800;
+}
+
+.foot div button {
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    text-align: left;
+    margin-top: 10px;
+}
+.bold{
+    font-size: smaller;
+    font-weight: 600;
+}
+
+/* ------------------- RESPONSIVENESS ------------------- */
+
+@media (max-width: 1024px) {
+    #stories {
+        font-size: 1.8rem;
+    }
+    .cards img {
+        width: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .right {
+        justify-content: center;
+    }
+
+    #stories {
+        font-size: 1.5rem;
+        width: 90%;
+        margin: auto;
+    }
+
+    .discover {
+        padding: 80px 10px;
+    }
+
+    .cards img {
+        width: 45%;
+    }
+
+    .looking {
+        text-align: center;
+        padding: 60px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .left img {
+        width: 80px;
+    }
+
+    #stories {
+        font-size: 1.3rem;
+    }
+
+    #srch {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .cards img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .looking h2,
+    .looking p {
+        text-align: center;
+    }
+
+}
+
+@media (max-width:339px){
+    .foot, .foot div{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
